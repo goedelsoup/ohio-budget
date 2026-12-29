@@ -1,8 +1,7 @@
 # skills
 
-Domain-specific skills available to agents in this repository. Generic skills inherited
-from yidam live in [`.vendor/prelude/skills/`](../.vendor/prelude/skills/); skills that
-require knowledge of this domain's corpus or toolkit live here.
+Domain-specific skills available to agents in this repository: those that require knowledge
+of this domain's corpus or toolkit. yidam vendors no skills of its own.
 
 Skills are added when a repeatable procedure emerges from inquiry, not preemptively. The
 procedures most likely to become skills in this domain are the two that a contributor
@@ -27,10 +26,3 @@ Fields per skill: filename, name, description, agents that invoke it.
 | [stage-delta](stage-delta.md) | Compute how an appropriation moved across bill versions and attribute each change to an action and actor |
 | [structural-balance](structural-balance.md) | Compute recurring revenue against recurring obligation for a biennium, isolating one-time money |
 <!-- /REGEN -->
-
-## Inherited from prelude
-
-| Skill | Purpose |
-|---|---|
-| [`bootstrap`](../.vendor/prelude/skills/bootstrap.md) | Repository initialization |
-| [`judge`](../.vendor/prelude/skills/judge.md) | Bootstrap result evaluation (test harness) |
