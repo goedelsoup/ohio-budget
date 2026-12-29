@@ -1,0 +1,241 @@
+# Known error-severity lint violations — this corpus's inherited debt.
+#
+# GENERATED. Rewritten by `yidam lint --bless`. A person writes four things here, and each
+# is kept: `expire_after`, `expire_record`, each entry's `note`, and the argument block
+# below this header's last line. Everything else is generated.
+#
+# `yidam lint` fails on any error-severity violation NOT listed here, and also when
+# something listed here no longer occurs — an exact baseline is the only kind that keeps
+# its meaning. Neither failure means the corpus got worse on its own; both mean this file
+# and the corpus disagree.
+#
+# Listing a violation here is not absolution. It records that the corpus was already in
+# this state when the ratchet was installed, so that the next one is attributable to the
+# commit that introduced it.
+#
+# `since` is the corpus commit at which an entry was first recorded, and it is CARRIED
+# FORWARD by later blessings rather than restamped — otherwise re-blessing would forgive
+# the debt again and the clock below would never run out.
+#
+# `expire_after` is how many corpus-touching commits an entry may survive before it stops
+# forgiving and the violation gates again. Absent means never, which is where a repository
+# starts. `expire_record` names the decision record that argues the number, and the record
+# states the same `expire_after`: a raise changes the record too, so the argument lands in
+# a file somebody reviews rather than in a commit message.
+#
+# `detail` is informational. Violations are identified by check id and node, so rewording
+# a message does not make the baseline stale. `note` is a person's, matched to its entry by
+# check and node, and never compared.
+#
+# ── this repository's argument: kept by --bless, written by people ──
+violations:
+  broken-prose-link:
+  - node: .yidam/corpus/expenditure/README.md:19
+    detail: "`../appropriation/foundation-funding-fy2024-25-as-enacted.yml` does not resolve from this file's directory"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/expenditure/foundation-funding-fy2024-actual.yml:19
+    detail: "`../../crates/obm/` does not resolve from this file's directory"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  malformed-yaml:
+  - node: .yidam/catalog/controlling-board-minutes.md
+    detail: "does not parse as YAML: invalid type: string \"Controlling Board meeting agendas and minutes\", expected a sequence at line 5, column 1"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/catalog/fred-price-indices.md
+    detail: "does not parse as YAML: invalid type: string \"https://fred.stlouisfed.org/\", expected a sequence at line 4, column 1"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/catalog/ga-bill-record.md
+    detail: "does not parse as YAML: invalid type: string \"https://www.legislature.ohio.gov/legislation/136/hb96/status\", expected a sequence at line 5, column 1"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/catalog/governor-hb33-veto-messages.md
+    detail: "does not parse as YAML: invalid type: string \"https://ohiocapitaljournal.com/wp-content/uploads/2025/05/VetoMessageHB33_Final.pdf\", expected a sequence at line 4, column 1"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/catalog/governor-hb96-veto-messages.md
+    detail: "does not parse as YAML: invalid type: string \"https://content.govdelivery.com/attachments/OHIOGOVERNOR/2025/07/01/file_attachments/3310799/Veto%20Messages.pdf\", expected a sequence at line 4, column 1"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/catalog/lsc-hb110-appropriation-spreadsheet.md
+    detail: "does not parse as YAML: invalid type: string \"https://www.lsc.ohio.gov/budget/134/main-operating-budget\", expected a sequence at line 4, column 1"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/catalog/lsc-hb153-budget-in-detail.md
+    detail: "does not parse as YAML: invalid type: string \"https://www.lsc.ohio.gov/budget/129/main-operating-budget\", expected a sequence at line 4, column 1"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/catalog/lsc-hb166-appropriation-spreadsheet.md
+    detail: "does not parse as YAML: invalid type: string \"https://www.lsc.ohio.gov/budget/133/main-operating-budget\", expected a sequence at line 4, column 1"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/catalog/lsc-hb33-actuals.md
+    detail: "does not parse as YAML: invalid type: string \"https://www.lsc.ohio.gov/assets/legislation/135/hb33/en0/files/hb33-appropriation-spreadsheet-with-actual-expenditures-and-adjusted-appropriations-as-enacted-135th-general-assembly-10077872.xlsx\", expected a sequence at line 4, column 1"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/catalog/lsc-hb33-appropriation-spreadsheet.md
+    detail: "does not parse as YAML: invalid type: string \"https://www.lsc.ohio.gov/assets/legislation/135/hb33/en0/files/hb33-appropriation-spreadsheet-as-enacted-135th-general-assembly-10077370.xlsx\", expected a sequence at line 4, column 1"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/catalog/lsc-hb33-comparison.md
+    detail: "does not parse as YAML: invalid type: string \"https://www.lsc.ohio.gov/assets/legislation/135/hb33/en0/files/hb33-edu-comparison-document-as-enacted-135th-general-assembly.pdf\", expected a sequence at line 4, column 1"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/catalog/lsc-hb49-budget-in-detail.md
+    detail: "does not parse as YAML: invalid type: string \"https://www.lsc.ohio.gov/budget/132/main-operating-budget\", expected a sequence at line 4, column 1"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/catalog/lsc-hb59-budget-in-detail.md
+    detail: "does not parse as YAML: invalid type: string \"https://www.lsc.ohio.gov/budget/130/main-operating-budget\", expected a sequence at line 4, column 1"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/catalog/lsc-hb64-budget-in-detail.md
+    detail: "does not parse as YAML: invalid type: string \"https://www.lsc.ohio.gov/budget/131/main-operating-budget\", expected a sequence at line 4, column 1"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/catalog/lsc-hb96-appropriation-spreadsheet.md
+    detail: "does not parse as YAML: invalid type: string \"https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-appropriation-spreadsheet-as-enacted-136th-general-assembly-10080152.xlsx\", expected a sequence at line 4, column 1"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/catalog/lsc-hb96-comparison.md
+    detail: "does not parse as YAML: invalid type: string \"https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-edu-comparison-document-as-enacted-136th-general-assembly.pdf\", expected a sequence at line 4, column 1"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/catalog/obm-annual-report.md
+    detail: "does not parse as YAML: invalid type: string \"https://archives.obm.ohio.gov/Files/Budget_and_Planning/Monthly_Financial_Report/\", expected a sequence at line 5, column 1"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/catalog/obm-controlling-board-manual.md
+    detail: "does not parse as YAML: invalid type: string \"https://archives.obm.ohio.gov/Files/Controlling_Board/Resources/Controlling_Board_Manual/\", expected a sequence at line 4, column 1"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/catalog/ohio-general-assembly-leadership.md
+    detail: "does not parse as YAML: invalid type: string \"https://en.wikipedia.org/wiki/133rd_Ohio_General_Assembly\", expected a sequence at line 5, column 1"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/catalog/orc-chapter-131.md
+    detail: "does not parse as YAML: invalid type: string \"Ohio Revised Code, Chapter 131\", expected a sequence at line 5, column 1"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  property-type:
+  - node: .yidam/corpus/agency/department-of-children-and-youth.yml
+    detail: "`established` is declared `date` and `FY2024 [inference]` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/bill-version/hb110-as-introduced.yml
+    detail: "`stage_date` is declared `date` and `[open] pending verification` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/bill-version/hb110-house-substitute.yml
+    detail: |-
+      `stage_date` is declared `date` and `[open] Not recoverable from the General Assembly's action table, which records one
+      "Reported - Substitute" action on 2021-04-21 and not the earlier moment the substitute
+      was introduced in committee. [verified]` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/bill-version/hb110-senate-substitute.yml
+    detail: |-
+      `stage_date` is declared `date` and `[open] Not recoverable from the General Assembly's action table, which records one
+      "Reported - Substitute" action on 2021-06-09 and not the earlier moment the substitute
+      was introduced in committee. [verified]` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/bill-version/hb153-as-introduced.yml
+    detail: "`stage_date` is declared `date` and `[open] pending verification` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/bill-version/hb166-house-substitute.yml
+    detail: |-
+      `stage_date` is declared `date` and `[open] Not recoverable from the General Assembly's action table, which records one
+      "Reported - Substitute" action on 2019-05-09 and not the earlier moment the substitute
+      was introduced in committee. [verified]` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/bill-version/hb166-senate-substitute.yml
+    detail: |-
+      `stage_date` is declared `date` and `[open] Not recoverable from the General Assembly's action table, which records one
+      "Reported - Substitute" action on 2019-06-20 and not the earlier moment the substitute
+      was introduced in committee. [verified]` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/bill-version/hb33-house-substitute.yml
+    detail: |-
+      `stage_date` is declared `date` and `[open] Not recoverable from the General Assembly's action table, which records one
+      "Reported - Substitute" action on 2023-04-26 and not the earlier moment the substitute was
+      introduced in committee. LSC publishes the two as separate columns with different
+      figures, so they are distinct documents. [verified]` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/bill-version/hb33-senate-substitute.yml
+    detail: |-
+      `stage_date` is declared `date` and `[open] Not recoverable from the General Assembly's action table, which records one
+      "Reported - Substitute" action on 2023-06-14 and not the earlier moment the substitute was
+      introduced in committee. LSC publishes the two as separate columns with different
+      figures, so they are distinct documents. [verified]` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/bill-version/hb96-house-substitute.yml
+    detail: |-
+      `stage_date` is declared `date` and `[open] Not recoverable from the General Assembly's action table, which records the
+      committee's single "Reported - Substitute" action on 2025-04-08 and not the earlier
+      moment the substitute was introduced in committee. LSC publishes the two as separate
+      columns with different figures, so they are distinct documents; the legislature's
+      record treats them as one event. [verified]` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/bill-version/hb96-senate-substitute.yml
+    detail: |-
+      `stage_date` is declared `date` and `[open] Not recoverable from the General Assembly's action table, which records the
+      committee's single "Reported - Substitute" action on 2025-06-10 and not the earlier
+      moment the substitute was introduced in committee. LSC publishes the two as separate
+      columns with different figures, so they are distinct documents; the legislature's
+      record treats them as one event. [verified]` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/bill/hb1-128th.yml
+    detail: "`introduced_date` is declared `date` and `[open] pending verification` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/bill/hb110-134th.yml
+    detail: "`introduced_date` is declared `date` and `[open] pending verification` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/bill/hb153-129th.yml
+    detail: "`introduced_date` is declared `date` and `[open] pending verification` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/bill/hb166-133rd.yml
+    detail: "`introduced_date` is declared `date` and `[open] pending verification` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/bill/hb33-135th.yml
+    detail: "`introduced_date` is declared `date` and `[open] pending verification` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/bill/hb49-132nd.yml
+    detail: "`introduced_date` is declared `date` and `[open] pending verification` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/bill/hb54-136th.yml
+    detail: "`introduced_date` is declared `date` and `[open] pending verification` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/bill/hb54-136th.yml
+    detail: "`enacted_date` is declared `date` and `[open] spring 2025, exact date pending verification` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/bill/hb59-130th.yml
+    detail: "`introduced_date` is declared `date` and `[open] pending verification` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/bill/hb64-131st.yml
+    detail: "`introduced_date` is declared `date` and `[open] pending verification` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/budget-action/controlling-board-fy2024-medicaid-transfer.yml
+    detail: "`action_date` is declared `date` and `[open] pending the controlling-board connector` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/budget-action/controlling-board-medicaid-transfer.yml
+    detail: "`action_date` is declared `date` and `[open] pending the controlling-board connector` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/budget-action/fy2020-executive-reduction.yml
+    detail: "`action_date` is declared `date` and `[open] spring 2020, pending verification` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/budget-action/hb33-house-amendment-foundation-funding.yml
+    detail: "`action_date` is declared `date` and `[open] 2023, pending verification` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/budget-action/hb33-senate-amendment-foundation-funding.yml
+    detail: "`action_date` is declared `date` and `[open] 2023, pending verification` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/budget-action/hb96-house-amendment-foundation-funding.yml
+    detail: "`action_date` is declared `date` and `[open] spring 2025, pending verification` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/budget-action/hb96-senate-amendment-foundation-funding.yml
+    detail: "`action_date` is declared `date` and `[open] spring 2025, pending verification` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/budget-action/hb96-veto-override-item-66.yml
+    detail: "`amount_delta` is declared `string` and is empty"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/forecast/medicaid-caseload-fy2014.yml
+    detail: "`issued_date` is declared `date` and `[open] pending the obm connector` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/forecast/medicaid-caseload-fy2020.yml
+    detail: "`issued_date` is declared `date` and `[open] pending the obm connector` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/forecast/medicaid-caseload-fy2024.yml
+    detail: "`issued_date` is declared `date` and `[open] pending the obm connector` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/forecast/obm-revenue-estimate-fy2012-income-tax.yml
+    detail: "`issued_date` is declared `date` and `[open] pending the obm connector` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/forecast/obm-revenue-estimate-fy2020-income-tax.yml
+    detail: "`issued_date` is declared `date` and `[open] pending the obm connector` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/forecast/obm-revenue-estimate-fy2022-sales-tax.yml
+    detail: "`issued_date` is declared `date` and `[open] pending the obm connector` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/forecast/obm-revenue-estimate-fy2026-sales-tax.yml
+    detail: "`issued_date` is declared `date` and `[open] pending the obm connector` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
+  - node: .yidam/corpus/forecast/obm-revenue-estimate-fy2026.yml
+    detail: "`issued_date` is declared `date` and `[open] early 2025, with the executive budget` is not a date — write `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if that is the precision it is known to"
+    since: e044df2025df332535ac26bba7fdccf05826d2a5
