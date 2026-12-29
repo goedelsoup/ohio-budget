@@ -1,15 +1,19 @@
 # Provenance of the yidam template this repository was derived from.
 #
-# Written by hand on 2026-12-28, because this repository was bootstrapped before
-# yidam recorded a pin. The commit was found by content: .yidam/.vendor/ matches
-# yidam/ at that commit file for file, except that cli/Cargo.lock is absent here.
+# Written at clone/overlay time, when the yidam source was still a git
+# repository. Updated by `mise run yidam-vendor-update`.
 #
-# `commit` is the resolvable pin. `committed` is that commit's date. `release` is
-# "unreleased" because no cli/v* release is at or behind it. `cli`, the binary that
-# wrote the file, is left out because none did.
+# `commit` is the resolvable pin: it is what the re-vendor procedure and CI
+# check out. `committed` is that commit's date. `release` is the cli/v*
+# release the pin installs, `+n` when n commits past it, or "unreleased".
+# `cli` is the binary that wrote this file, not the one the pin installs:
+# version (build commit).
+#
+# See .yidam/.vendor/prelude/guidelines/directories.md for the re-vendor procedure.
 
 [yidam]
 origin    = "https://github.com/goedelsoup/yidam"
-commit    = "96afd0ad7376f5dff9d682c0006a8854f89904e0"
-committed = "2026-07-21"
-release   = "unreleased"
+commit    = "b47e80976b837a525a6d37f50683cafc49480c1f"
+committed = "2026-12-28"
+release   = "cli/v0.37.0"
+cli       = "0.37.0 (b47e809)"

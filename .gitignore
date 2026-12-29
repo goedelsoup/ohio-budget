@@ -22,10 +22,9 @@ dist/
 # mise
 .mise.local.toml
 
-# .config/mise/conf.d/yidam.toml wires mise.yidam.toml into mise and must be
-# tracked. Negated here because a global gitignore commonly excludes /.config,
-# and losing this file silently drops every yidam task from `mise run`.
-!/.config/
+# The pinned yidam binary, installed by `mise run yidam-build`, and the vector index
+.yidam/bin/
+.yidam/index/
 
 # macOS
 .DS_Store

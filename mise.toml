@@ -1,31 +1,26 @@
 # mise.toml — task and toolchain entry point for this yidam-derived repository.
 #
-# The yidam CLI tasks (yidam-build, regen, graph-check, bundle, …) live in
-# mise.yidam.toml, copied to the repo root by `yidam overlay` during bootstrap.
-# Overlay refuses to run against a repository that already has .yidam/, so
-# nothing re-syncs that file in place today. Treat it as vendored anyway and
-# edit this one, so a future refresh finds nothing here to clobber.
-#
-# mise has no config-level `extends`/`include`, so mise.yidam.toml is wired in
-# as a config fragment: .config/mise/conf.d/yidam.toml symlinks to it. mise
-# auto-loads conf.d fragments, so `mise tasks` and `mise run <task>` see the
-# yidam tasks with no MISE_ENV needed. Keep repo-specific tools and tasks here.
+# The yidam CLI tasks (yidam-build, regen, graph-check, bundle, …) are inherited from
+# mise.yidam.toml, which `mise run yidam-vendor-update` replaces whole. Do not edit that
+# file. Keep repo-specific tools and tasks here, under names it does not use: a task in an
+# included file beats one of the same name defined here.
+
+[task_config]
+includes = ["mise.yidam.toml"]
+
+[env]
+# The yidam this repository pins, ahead of any other on the machine.
+_.path = [".yidam/bin"]
 
 [tools]
+# <!-- YIDAM:TOOLS --> written by yidam-vendor-update from .yidam.toml — do not edit
+"github:goedelsoup/yidam" = { version = "0.37.0", version_prefix = "cli/v" }
+# <!-- /YIDAM:TOOLS -->
 rust = { version = "1.88.0", components = "rustfmt,clippy" }
 # The web layer's runtime. Declared here rather than left to whatever the machine has,
 # because CI runs the same `mise run ci` this file defines, and a toolchain named in two
 # places is a toolchain that drifts in one of them.
 node = "24"
-
-# Override. mise.yidam.toml ships `cargo install --path yidam/cli`, but the
-# bootstrap vendor step moves yidam/ to .yidam/.vendor/, so that path is dead in
-# every bootstrapped repo. Overridden here rather than edited there so the fix
-# is not lost if that file is ever refreshed, and because repo-specific tasks
-# belong in this file regardless.
-[tasks.yidam-build]
-description = "Compile and install the yidam binary from the vendored CLI to ~/.cargo/bin."
-run = "cargo install --path .yidam/.vendor/cli"
 
 # ── domain computer (crates/) ─────────────────────────────────────────────
 
@@ -161,7 +156,7 @@ echo "vendor layer matches its pin ($pinned)"
 '''
 
 [tasks.ci]
-description = "Full gate: format, lint, test, validate the corpus, and check graph integrity."
+description = "Full gate: format, lint, test, validate the corpus, and check its graph, its lint and its indexes."
 run = [
   "cargo fmt --all --manifest-path crates/Cargo.toml -- --check",
   "cargo clippy --workspace --manifest-path crates/Cargo.toml -- -D warnings",
@@ -172,7 +167,9 @@ run = [
   "cargo run -q --manifest-path crates/Cargo.toml --bin emit-schemas -- .yidam/schemas",
   "git diff --exit-code -- .yidam/schemas",
   "cargo run -q --manifest-path crates/Cargo.toml --bin corpus-validate -- .",
-  "yidam graph-check",
+  "mise run graph-check",
+  "mise run graph-lint",
+  "mise run regen-check",
   "mise run vendor-check",
   # The web layer's own gate. `web-build` depends on `export`, so a change to the
   # corpus or a calculator that the site cannot render fails here rather than at
