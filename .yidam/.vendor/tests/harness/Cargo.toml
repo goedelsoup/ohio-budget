@@ -1,3 +1,0 @@
-[workspace]
-members = ["yidam-harness"]
-resolver = "2"

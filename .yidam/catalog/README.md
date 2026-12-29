@@ -18,28 +18,30 @@ Fields per entry: slug, source type (paper/dataset/API/database/other), descript
                   corpus citation count (used-by).
 Sorted by: type, then slug.
 -->
-| Entry | Description | Citations |
-|---|---|---|
-| [controlling-board-minutes.md](controlling-board-minutes.md) | — | 3 |
-| [fred-price-indices.md](fred-price-indices.md) | — | 0 |
-| [ga-bill-record.md](ga-bill-record.md) | — | 53 |
-| [governor-hb33-veto-messages.md](governor-hb33-veto-messages.md) | — | 2 |
-| [governor-hb96-veto-messages.md](governor-hb96-veto-messages.md) | — | 6 |
-| [lsc-hb110-appropriation-spreadsheet.md](lsc-hb110-appropriation-spreadsheet.md) | — | 96 |
-| [lsc-hb153-budget-in-detail.md](lsc-hb153-budget-in-detail.md) | — | 46 |
-| [lsc-hb166-appropriation-spreadsheet.md](lsc-hb166-appropriation-spreadsheet.md) | — | 106 |
-| [lsc-hb33-actuals.md](lsc-hb33-actuals.md) | — | 7 |
-| [lsc-hb33-appropriation-spreadsheet.md](lsc-hb33-appropriation-spreadsheet.md) | — | 86 |
-| [lsc-hb33-comparison.md](lsc-hb33-comparison.md) | — | 3 |
-| [lsc-hb49-budget-in-detail.md](lsc-hb49-budget-in-detail.md) | — | 72 |
-| [lsc-hb59-budget-in-detail.md](lsc-hb59-budget-in-detail.md) | — | 83 |
-| [lsc-hb64-budget-in-detail.md](lsc-hb64-budget-in-detail.md) | — | 68 |
-| [lsc-hb96-appropriation-spreadsheet.md](lsc-hb96-appropriation-spreadsheet.md) | — | 101 |
-| [lsc-hb96-comparison.md](lsc-hb96-comparison.md) | — | 8 |
-| [obm-annual-report.md](obm-annual-report.md) | — | 17 |
-| [obm-controlling-board-manual.md](obm-controlling-board-manual.md) | — | 0 |
-| [ohio-general-assembly-leadership.md](ohio-general-assembly-leadership.md) | — | 2 |
-| [orc-chapter-131.md](orc-chapter-131.md) | — | 5 |
+| Entry | Type | Description | Obtained | Artifacts | Nodes | Elsewhere |
+|---|---|---|---|---|---|---|
+| [controlling-board-minutes.md](controlling-board-minutes.md) | — | — | yes | — | 3 | 0 |
+| [fred-price-indices.md](fred-price-indices.md) | — | — | yes | — | 0 | 0 |
+| [ga-bill-record.md](ga-bill-record.md) | — | — | yes | — | 53 | 0 |
+| [governor-hb33-veto-messages.md](governor-hb33-veto-messages.md) | — | — | yes | — | 2 | 0 |
+| [governor-hb96-veto-messages.md](governor-hb96-veto-messages.md) | — | — | yes | — | 6 | 0 |
+| [lsc-hb110-appropriation-spreadsheet.md](lsc-hb110-appropriation-spreadsheet.md) | — | — | yes | — | 96 | 0 |
+| [lsc-hb153-budget-in-detail.md](lsc-hb153-budget-in-detail.md) | — | — | yes | — | 46 | 0 |
+| [lsc-hb166-appropriation-spreadsheet.md](lsc-hb166-appropriation-spreadsheet.md) | — | — | yes | — | 106 | 0 |
+| [lsc-hb33-actuals.md](lsc-hb33-actuals.md) | — | — | yes | — | 7 | 0 |
+| [lsc-hb33-appropriation-spreadsheet.md](lsc-hb33-appropriation-spreadsheet.md) | — | — | yes | — | 86 | 0 |
+| [lsc-hb33-comparison.md](lsc-hb33-comparison.md) | — | — | yes | — | 3 | 0 |
+| [lsc-hb49-budget-in-detail.md](lsc-hb49-budget-in-detail.md) | — | — | yes | — | 72 | 0 |
+| [lsc-hb59-budget-in-detail.md](lsc-hb59-budget-in-detail.md) | — | — | yes | — | 83 | 0 |
+| [lsc-hb64-budget-in-detail.md](lsc-hb64-budget-in-detail.md) | — | — | yes | — | 68 | 0 |
+| [lsc-hb96-appropriation-spreadsheet.md](lsc-hb96-appropriation-spreadsheet.md) | — | — | yes | — | 101 | 0 |
+| [lsc-hb96-comparison.md](lsc-hb96-comparison.md) | — | — | yes | — | 8 | 0 |
+| [obm-annual-report.md](obm-annual-report.md) | — | — | yes | — | 16 | 1 |
+| [obm-controlling-board-manual.md](obm-controlling-board-manual.md) | — | — | yes | — | 0 | 0 |
+| [ohio-general-assembly-leadership.md](ohio-general-assembly-leadership.md) | — | — | yes | — | 2 | 0 |
+| [orc-chapter-131.md](orc-chapter-131.md) | — | — | yes | — | 5 | 0 |
+
+**Nodes** counts corpus instances that cite this entry, by a link, an edge `source:`, a quotation's `of:` or an evidenced list entry's `source` — the number every gate reads, and what `catalog-uncited` means by *no corpus node draws on this source*. **Elsewhere** counts other files under `.yidam/corpus/` that link here: class definitions and README prose. They are kept apart rather than summed, because a claim resting on a source and a page linking to one are different things. **Artifacts** counts what an entry records having obtained, by content address, and how many of those records name bytes — `1 of 2` is an entry that recorded two and gave a digest for one. It says nothing about whether the bytes are present or correct: that is a fact about the machine asking, and `yidam vault verify` is where it is answered.
 <!-- /REGEN -->
 
 ## Adding a source

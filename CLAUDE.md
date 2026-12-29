@@ -7,12 +7,10 @@ output lives in `web/`. Before adding or editing nodes, read
 in particular the claim-confidence tags (`[verified]`, `[inference]`, `[open]`), which are load-bearing
 here rather than decorative.
 
-`.yidam/.vendor/` is vendored template infrastructure — the yidam template layer, put here by the
-bootstrap step that moved `yidam/` under `.yidam/.vendor/`. Do not edit anything under it. Note
-that the reason is not the obvious one: `yidam overlay` refuses to run against a repository that
-already has `.yidam/`, and it writes `yidam/` rather than `.yidam/.vendor/`, so nothing re-syncs
-this directory in place today. An edit here is therefore not overwritten but stranded — carried
-forward as a private fork of the template that no upstream change will reconcile.
+`.yidam/.vendor/` is vendored template infrastructure. Do not edit anything under it.
+`prelude/` is replaced whole by `mise run yidam-vendor-update`, so an edit there is discarded by the
+next update. `design/` is different: yidam no longer ships it, and it stays because the site imports
+its tokens, so no update reaches it.
 
 [`.gitattributes`](.gitattributes) marks it, and `.yidam/sources/`, as vendored: neither counts
 toward the repository's language statistics, and both arrive collapsed in a pull request diff.
