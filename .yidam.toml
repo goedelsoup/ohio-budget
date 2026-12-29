@@ -1,0 +1,15 @@
+# Provenance of the yidam template this repository was derived from.
+#
+# Written by hand on 2026-12-28, because this repository was bootstrapped before
+# yidam recorded a pin. The commit was found by content: .yidam/.vendor/ matches
+# yidam/ at that commit file for file, except that cli/Cargo.lock is absent here.
+#
+# `commit` is the resolvable pin. `committed` is that commit's date. `release` is
+# "unreleased" because no cli/v* release is at or behind it. `cli`, the binary that
+# wrote the file, is left out because none did.
+
+[yidam]
+origin    = "https://github.com/goedelsoup/yidam"
+commit    = "96afd0ad7376f5dff9d682c0006a8854f89904e0"
+committed = "2026-07-21"
+release   = "unreleased"
