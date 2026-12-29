@@ -38,6 +38,9 @@ jobs:
       - uses: Swatinem/rust-cache@v2
         with:
           workspaces: crates
+          # Not ~/.cargo/bin: a cache saved before yidam 0.37.0 holds the yidam this workflow
+          # used to compile there, and the gate ran that one instead of the pinned release.
+          cache-bin: "false"
 
       - name: Cache the web layer's dependencies
         uses: actions/cache@v4
