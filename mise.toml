@@ -14,7 +14,7 @@ _.path = [".yidam/bin"]
 
 [tools]
 # <!-- YIDAM:TOOLS --> written by yidam-vendor-update from .yidam.toml — do not edit
-"github:goedelsoup/yidam" = { version = "0.37.0", version_prefix = "cli/v" }
+"github:goedelsoup/yidam" = { version = "0.38.0", version_prefix = "cli/v" }
 # <!-- /YIDAM:TOOLS -->
 rust = { version = "1.88.0", components = "rustfmt,clippy" }
 # The web layer's runtime. Declared here rather than left to whatever the machine has,
